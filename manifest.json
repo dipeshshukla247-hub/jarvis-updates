@@ -1,0 +1,9 @@
+{
+ "app": "jarvis",
+ "version": "1.17.1",
+ "notes": "- **Updates over the internet:** publish from one PC, every Jarvis updates. Settings > Updates (or `setup_updates.bat` once, then `publish_update.bat`) builds a signed update; you upload three files to any https address. Friends' copies check it automatically, show \"Update available\", and install on \"update Jarvis\" (or by themselves at next start if they tick it). See UPDATES.md.\n- Safe by design: Ed25519 signature from a private key that stays on your PC, SHA-256 check, no downgrades, no files outside the Jarvis folder, a person's key/memory/recordings are never touched, and a failed update is rolled back automatically.\n- Voice/text: \"check for updates\", \"update Jarvis\". Only the owner can install or publish when accounts are on.",
+ "zip": "jarvis-1.17.1.zip",
+ "sha256": "12598f0c209e7d57044ce0a538f554f05abd833bbd25d3178644e9c3be69cf22",
+ "size": 929760,
+ "published": "2026-12-20"
+}
