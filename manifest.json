@@ -1,9 +1,9 @@
 {
  "app": "jarvis",
- "version": "1.17.1",
- "notes": "- **Updates over the internet:** publish from one PC, every Jarvis updates. Settings > Updates (or `setup_updates.bat` once, then `publish_update.bat`) builds a signed update; you upload three files to any https address. Friends' copies check it automatically, show \"Update available\", and install on \"update Jarvis\" (or by themselves at next start if they tick it). See UPDATES.md.\n- Safe by design: Ed25519 signature from a private key that stays on your PC, SHA-256 check, no downgrades, no files outside the Jarvis folder, a person's key/memory/recordings are never touched, and a failed update is rolled back automatically.\n- Voice/text: \"check for updates\", \"update Jarvis\". Only the owner can install or publish when accounts are on.",
- "zip": "jarvis-1.17.1.zip",
- "sha256": "12598f0c209e7d57044ce0a538f554f05abd833bbd25d3178644e9c3be69cf22",
- "size": 929760,
- "published": "2026-12-20"
+ "version": "1.25.1",
+ "notes": "- **Stay signed in on this device:** when you sign in there is a new tick box, \"Keep me signed in on this device\" (on by default). Next time Jarvis starts on the same PC and browser window you go straight in, with no password and no account picker. Signing out, changing the password, removing the account or turning accounts off makes the device ask again. Devices you don't use for 6 months are forgotten. Only a hash of the device key is stored on the PC.\n- **Faster, smoother start:** the web font no longer blocks the first screen (a slow or missing internet connection used to hold it up). Jarvis now checks in the first second how fast the PC draws; on a slow one it switches to a lighter mode (smaller glow canvas, 30 pictures a second, half the particles, no panel shadows or blur, slower scenery) and remembers that for the next start. If it is still slow it reduces effects after about 5 seconds instead of 10.\n- **Themes tidy-up:** the design picker tiles are all the same size and every thumbnail sits inside its tile (some, like Cyberpunk and Thor, stuck out); all Settings tabs fit on one row; spacing under the picker fixed.",
+ "zip": "jarvis-1.25.1.zip",
+ "sha256": "60f615b535cc7206db9299ea7a9e4ffd7b87b3e3b5c1de4b96710f7a660af3f7",
+ "size": 975919,
+ "published": "2026-12-22"
 }
