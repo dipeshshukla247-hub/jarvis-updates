@@ -1,9 +1,9 @@
 {
  "app": "jarvis",
- "version": "1.26.1",
- "notes": "- **Answers inside Jarvis, no browser:** when you ask a question Basic Mode can't do by itself (\"who is Albert Einstein\", \"what is the capital of Japan\", \"why is the sky blue\", \"look up photosynthesis\"), Jarvis now looks it up on the internet and shows the answer on its own screen, and reads out the first sentences. It tries a quick answer or calculation first, then an encyclopedia summary, then the top web results (also shown, as text). Questions about live things (weather, scores, prices, news) go to the web results. The screen has buttons for \"Read more\" and \"Search this on Google\" if you want the browser. No AI key needed. If there is no internet, or nothing was found, Jarvis says so instead of opening a browser. Saying \"google\" plus your question still opens your browser.",
- "zip": "jarvis-1.26.1.zip",
- "sha256": "051d904e7c2f228688dac93ce5be3b8f5bdb6ba7192a358cab85f0cbbf72d31e",
- "size": 979960,
- "published": "2026-12-22"
+ "version": "1.29.0",
+ "notes": "- **Windows, Mac and Linux, repaired and hardened.** New Linux support (`install_linux.sh`, `uninstall_linux.sh`, `stop_jarvis.sh`, `Jarvis-Setup-Linux.sh`; any distro with Python 3.10+; x86-64 and ARM64): the installer detects distro and CPU, makes a private `.venv`, adds a launcher and an applications-menu entry, only uses sudo after asking, and the uninstaller removes only what the install manifest lists and keeps your data. Linux now has app launching, volume, brightness, lock, screenshots (several backends), Wi-Fi name, window control (X11) and your XDG folders. Mac: installer logs to `~/.jarvis/install.log`, refuses macOS older than 10.15, ad-hoc signs the app, no longer strips the quarantine flag, plus `uninstall_mac.command`. Windows: no more `-ExecutionPolicy Bypass` anywhere, ARM64 check (needs Windows 11 for x64 emulation), `uninstall.bat`, an installer that refuses a folder it did not create, optional (non-fatal) camera packages and a face-model download that now asks first. All three one-file installers check a SHA-256 of their payload and refuse unsafe paths. `sign_notarize_mac.sh`, `sign_windows.ps1` and `sign_release.sh` are for the publisher and refuse to run without real signing credentials.\n- **Security fixes:** the local API now rejects requests whose Host is not this computer (DNS-rebinding); `.env` and the signing key are owner-only from the first byte and the data folder is private; \"stop old Jarvis\" no longer kills unrelated Python programs or other br",
+ "zip": "jarvis-1.29.0.zip",
+ "sha256": "c31cf8e86ea9093653b08ecee1fee5fe2c73af6f09e1d3ae84d7e66b9431b3fd",
+ "size": 1056715,
+ "published": "2026-12-25"
 }
